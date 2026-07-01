@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --background: #2F110C;
+    --border: #532C23;
+    --kayu: #90685C;
+    --bg-utama: #FBEED9;
+    --border-sec: #DECAB7;
+    --but: #D1B29E;
+    --teks: #6E5C52;
+    --heading: #EF6C35;
+}
+
+body{
+    background-color: var(--bg-utama);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+}
+h1{
+    color: var(--heading);
+}
